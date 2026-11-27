@@ -1878,24 +1878,67 @@ hl.langs08.shell = {
 }
 
 hl.langs.zsh = {
-    zshFlag = {link = "Special"},
-    zshOptStart = {fg = c.purple, gui = italic},
-    zshOption = {link = "Identifier"},
-    zshSubst = fgs.green,
-    zshSubstDelim = fgs.purple,
-    zshFunction = {link = "TSFunction"},
-    zshPrecommand = {fg = c.sea_green, gui = bold},
-    zshPreproc = {fg = c.purple, gui = italic},
-    zshDeref = fgs.blue,
-    zshTypes = fgs.orange,
+    zshString = {link = "String"},
+    zshFunction = {link = "Function"},
+    zshCommands = {link = "Keyword"},
+    zshCommand = {fg = c.red, gui = bold},
     zshVariable = fgs.blue,
     zshVariableDef = fgs.blue,
+    zshBuiltinVar = {link = "PreProc"},
+    zshFlag = {link = "Special"},        -- local -i
+    zshVarAssign = {link = "Operator"},  -- =
+    zshRedir = {link = "Operator"},
     zshNumber = fgs.purple,
-    zshCommand = {fg = c.red, gui = bold},
-    zshKeymap = {link = "TSConstBuiltin"},
+    zshDelim = {fg = c.blue},            -- sh.vim
+    zshSemicolon = {link = "Keyword"},
+    zshShortDeref = {link = "PreProc"},  -- $1, $2
+    zshDeref = fgs.blue,
     zshBrackets = {fg = c.blue},
-    -- sh.vim
-    zshDelim = {fg = c.blue},
+    zshSubst = fgs.green,
+    zshSubstDelim = fgs.purple,
+
+    zshKeyword = {link = "Keyword"},
+    zshTypes = fgs.orange,
+    zshConditional = {link = "Conditional"},
+    zshException = {link = "Exception"},
+
+    zshOption = {link = "Identifier"},
+    zshOptStart = {fg = c.purple, gui = italic},
+    zshOptKeyword = {fg = c.purple, gui = italic},
+
+    zshPrecommand = {fg = c.sea_green, gui = bold},
+    zshPreproc = {fg = c.purple, gui = italic},
+    zshKeymap = {link = "TSConstBuiltin"},
+}
+
+hl.langs08.zsh = {
+    ["@string.zsh"] = {link = "zshString"},
+    ["@function.zsh"] = {link = "zshFunction"},
+    ["@function.builtin.zsh"] = {link = "zshCommands"},
+    ["@function.call.zsh"] = {link = "@function.call"},
+    ["@constant.zsh"] = {link = "zshBuiltinVar"},
+    ["@variable.zsh"] = {link = "zshVariable"},
+    ["@variable.builtin.zsh"] = {fg = c.sea_green, gui = bold},
+    ["@variable.parameter.zsh"] = {link = "zshFlag"},
+    ["@string.regex.zsh"] = fgs.aqua,
+    ["@constant.regex.zsh"] = {fg = c.green, gui = bold},
+    ["@operator.zsh"] = {link = "@operator"},
+    ["@number.zsh"] = {link = "@number"},
+    ["@punctuation.delimiter.zsh"] = {link = "zshSemicolon"},
+    ["@punctuation.special.zsh"] = {link = "zshDeref"},
+    ["@punctuation.bracket.zsh"] = {link = "zshBrackets"},
+
+    ["@attribute.builtin.zsh"] = {link = "zshSubst"},
+
+    ["@keyword.zsh"] = {link = "zshTypes"},
+    ["@keyword.repeat.zsh"] = fgs.purple,
+    ["@keyword.conditional.zsh"] = {link = "zshConditional"},
+    -- TODO:
+    -- ["@keyword.type.zsh"] = {link = "zshTypes"},
+
+    -- ["@parameter.bash"] = fgs.green,
+    -- ["@constant.bash"] = fgs.blue,
+    -- ["@variable.bash"] = fgs.blue,
 }
 
 --  ╭─────╮
