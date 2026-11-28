@@ -75,7 +75,9 @@ local fgs = {
     glorious_sunset = "#FE8019",
     surimi_orange = "#FFA066",
     jasper_orange = "#E78A4E",
+    bright_orange = "#F06431",
 
+    turquoise = "#3FBA94",
     vintage_blue = "#88B7B5",
     fountain_blue = "#76C1D2",
     pastel_meadow = "#A7CAB1",

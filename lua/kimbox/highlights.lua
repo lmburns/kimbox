@@ -227,13 +227,13 @@ hl.syntax = {
     SpecialComment = {fg = c.coyote_brown1, gui = italic},
     Todo = {fg = c.purple, bg = c.none, gui = bold},
     Underlined = {fg = c.none, gui = "underline"},
-    Title = {fg = c.orange, gui = bold},           -- titles for output from ":set all", ":autocmd" etc
-    Title1 = {fg = c.infra_red, gui = "bold"},     -- CUSTOM: markdown heading 1
-    Title2 = {fg = "#F06431", gui = "bold"},       -- CUSTOM: markdown heading 2
-    Title3 = {fg = c.russian_green, gui = "bold"}, -- CUSTOM: markdown heading 3
-    Title4 = {fg = c.green, gui = "bold"},         -- CUSTOM: markdown heading 4
-    Title5 = {fg = c.purple, gui = "bold"},        -- CUSTOM: markdown heading 5
-    Title6 = {fg = "#458588", gui = "bold"},       -- CUSTOM: markdown heading 6
+    Title = {fg = c.orange, gui = bold}, -- titles for output from ":set all", ":autocmd" etc
+    Title1 = {fg = c.infra_red, gui = "bold"}, -- CUSTOM: markdown heading 1
+    Title2 = {fg = c.turquoise, gui = "bold"}, -- CUSTOM: markdown heading 2
+    Title3 = {fg = c.jade_green, gui = "bold"}, -- CUSTOM: markdown heading 3
+    Title4 = {fg = glorious_sunset, gui = "bold"}, -- CUSTOM: markdown heading 4
+    Title5 = {fg = c.purple, gui = "bold"}, -- CUSTOM: markdown heading 5
+    Title6 = {fg = "#458588", gui = "bold"}, -- CUSTOM: markdown heading 6
     Code = fgs.puce,
     -- === Custom ===
     Bold = {fg = c.deep_lilac, gui = "bold"},
@@ -561,6 +561,7 @@ hl.langs08.vimdoc = {
     ["@string.vimdoc"] = {link = "@string"},
     ["@string.special.url.vimdoc"] = {link = "TSURI"},
     ["@comment.note.vimdoc"] = {fg = c.blue, gui = bold},
+    ["@comment.warning.vimdoc"] = {fg = c.yellow, gui = bold},
     ["@text.uri.vimdoc"] = {link = "@text.uri"},
     ["@parameter.vimdoc"] = {link = "@paramter"},
     ["@variable.parameter.vimdoc"] = {link = "@parameter"},
@@ -571,7 +572,7 @@ hl.langs08.vimdoc = {
     ["@markup.heading.3.vimdoc"] = {fg = c.red, gui = bold},
     ["@markup.heading.4.vimdoc"] = {fg = c.ube, gui = bold},
     ["@markup.heading.5.vimdoc"] = {link = "Title5"},
-    ["@markup.link.vimdoc"] = {fg = c.purple, gui = underline},
+    ["@markup.link.vimdoc"] = {fg = c.green, gui = bold},
     -- old
     ["@text.title.help"] = fgs.red,
     ["@label.help"] = fgs.blue,
