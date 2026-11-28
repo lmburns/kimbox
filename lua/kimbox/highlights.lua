@@ -231,7 +231,7 @@ hl.syntax = {
     Title1 = {fg = c.infra_red, gui = "bold"}, -- CUSTOM: markdown heading 1
     Title2 = {fg = c.turquoise, gui = "bold"}, -- CUSTOM: markdown heading 2
     Title3 = {fg = c.jade_green, gui = "bold"}, -- CUSTOM: markdown heading 3
-    Title4 = {fg = glorious_sunset, gui = "bold"}, -- CUSTOM: markdown heading 4
+    Title4 = {fg = c.glorious_sunset, gui = "bold"}, -- CUSTOM: markdown heading 4
     Title5 = {fg = c.purple, gui = "bold"}, -- CUSTOM: markdown heading 5
     Title6 = {fg = "#458588", gui = "bold"}, -- CUSTOM: markdown heading 6
     Code = fgs.puce,
