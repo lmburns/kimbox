@@ -232,7 +232,7 @@ hl.syntax = {
     Title = {fg = c.orange, gui = bold}, -- titles for output from ":set all", ":autocmd" etc
     Title1 = {fg = c.infra_red, gui = "bold"}, -- CUSTOM: markdown heading 1
     Title2 = {fg = c.shakespeare, gui = "bold"}, -- CUSTOM: markdown heading 2
-    Title3 = {fg = c.brink, gui = "bold"}, -- CUSTOM: markdown heading 3
+    Title3 = {fg = c.pastel_meadow, gui = "bold"}, -- CUSTOM: markdown heading 3
     Title4 = {fg = c.glorious_sunset, gui = "bold"}, -- CUSTOM: markdown heading 4
     Title5 = {fg = c.purple, gui = "bold"}, -- CUSTOM: markdown heading 5
     Title6 = {fg = "#458588", gui = "bold"}, -- CUSTOM: markdown heading 6
